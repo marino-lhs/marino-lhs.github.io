@@ -270,6 +270,16 @@
     .card-pyramid .app-icon { background: rgba(224,96,80,0.15); }
     .card-pyramid .app-icon svg { stroke: #e06050; }
 
+    .card-analysis::before { background: radial-gradient(ellipse at top, rgba(232,197,71,0.12), transparent 70%); }
+    .card-analysis:hover { border-color: rgba(232,197,71,0.35); }
+    .card-analysis .app-icon { background: rgba(232,197,71,0.15); }
+    .card-analysis .app-icon svg { stroke: #e8c547; }
+
+    .card-partwrite::before { background: radial-gradient(ellipse at top, rgba(167,123,224,0.12), transparent 70%); }
+    .card-partwrite:hover { border-color: rgba(167,123,224,0.35); }
+    .card-partwrite .app-icon { background: rgba(167,123,224,0.15); }
+    .card-partwrite .app-icon svg { stroke: #a77be0; }
+
     .app-name {
       font-family: 'Playfair Display', serif;
       font-size: 0.95rem;
@@ -486,6 +496,38 @@
           </div>
           <div class="app-name">Harmonic Dictation</div>
           <div class="app-desc">Notate chord progressions by ear</div>
+          <div class="arrow">→</div>
+        </a>
+
+        <!-- Harmonic Analysis -->
+        <a class="app-card card-analysis" href="https://ha.marinomusic.net" target="_blank" rel="noopener">
+          <div class="app-icon">
+            <svg viewBox="0 0 24 24">
+              <line x1="6" y1="6" x2="6" y2="18"/>
+              <line x1="3.5" y1="6" x2="8.5" y2="6"/>
+              <line x1="3.5" y1="18" x2="8.5" y2="18"/>
+              <polyline points="11 6 15.5 18 20 6"/>
+            </svg>
+          </div>
+          <div class="app-name">Harmonic Analysis</div>
+          <div class="app-desc">Roman numeral analysis practice</div>
+          <div class="arrow">→</div>
+        </a>
+
+        <!-- Part Writing -->
+        <a class="app-card card-partwrite" href="https://partwriting.marinomusic.net" target="_blank" rel="noopener">
+          <div class="app-icon">
+            <svg viewBox="0 0 24 24">
+              <line x1="2" y1="5" x2="10" y2="5"/>
+              <line x1="2" y1="9" x2="10" y2="9"/>
+              <line x1="2" y1="13" x2="6" y2="13"/>
+              <line x1="2" y1="17" x2="3" y2="17"/>
+              <path d="M17 3.5a2.1 2.1 0 0 1 3 3L9.5 17l-4 1 1-4L17 3.5z"/>
+              <line x1="13" y1="21" x2="21" y2="21"/>
+            </svg>
+          </div>
+          <div class="app-name">Part Writing</div>
+          <div class="app-desc">Four-part SATB voice leading</div>
           <div class="arrow">→</div>
         </a>
 
