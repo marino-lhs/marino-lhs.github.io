@@ -280,6 +280,16 @@
     .card-partwrite .app-icon { background: rgba(167,123,224,0.15); }
     .card-partwrite .app-icon svg { stroke: #a77be0; }
 
+    .card-nht::before { background: radial-gradient(ellipse at top, rgba(78,196,216,0.12), transparent 70%); }
+    .card-nht:hover { border-color: rgba(78,196,216,0.35); }
+    .card-nht .app-icon { background: rgba(78,196,216,0.15); }
+    .card-nht .app-icon svg { stroke: #4ec4d8; }
+
+    .card-cadence::before { background: radial-gradient(ellipse at top, rgba(148,208,94,0.12), transparent 70%); }
+    .card-cadence:hover { border-color: rgba(148,208,94,0.35); }
+    .card-cadence .app-icon { background: rgba(148,208,94,0.15); }
+    .card-cadence .app-icon svg { stroke: #94d05e; }
+
     .app-name {
       font-family: 'Playfair Display', serif;
       font-size: 0.95rem;
@@ -528,6 +538,36 @@
           </div>
           <div class="app-name">Part Writing</div>
           <div class="app-desc">Four-part SATB voice leading</div>
+          <div class="arrow">→</div>
+        </a>
+
+        <!-- Non-Harmonic Tones -->
+        <a class="app-card card-nht" href="https://nht.marinomusic.net" target="_blank" rel="noopener">
+          <div class="app-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="4.5" cy="17" r="2"/>
+              <circle cx="12" cy="12" r="2"/>
+              <circle cx="19.5" cy="7" r="2"/>
+              <circle cx="12" cy="12" r="5" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <div class="app-name">Non-Harmonic Tones</div>
+          <div class="app-desc">Identify passing, neighbor &amp; more</div>
+          <div class="arrow">→</div>
+        </a>
+
+        <!-- Cadence Practice -->
+        <a class="app-card card-cadence" href="https://cadence.marinomusic.net" target="_blank" rel="noopener">
+          <div class="app-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="7" cy="16" r="2.3"/>
+              <line x1="9.3" y1="16" x2="9.3" y2="5"/>
+              <line x1="15" y1="4" x2="15" y2="20"/>
+              <rect x="18.5" y="4" width="1.5" height="16"/>
+            </svg>
+          </div>
+          <div class="app-name">Cadences</div>
+          <div class="app-desc">Name the cadence type</div>
           <div class="arrow">→</div>
         </a>
 
